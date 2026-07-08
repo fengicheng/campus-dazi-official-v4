@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="校园搭子面向大学生日常活动场景，把发现活动、报名入群、到场签到和评价反馈连续组织起来。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="校园搭子｜让校园组队不再靠临时喊人">
+  <meta property="og:description" content="从差一个人，到活动完成，让校园组队的每一步都有清楚状态。">
+  <title>校园搭子｜让校园组队不再靠临时喊人</title>
+  <link rel="icon" href="assets/campus-dazi-brand/brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/campus-dazi-brand/campus-dazi-v4.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <nav class="nav shell" aria-label="主要导航">
+      <a class="brand" href="#top" aria-label="校园搭子首页">
+        <img src="assets/campus-dazi-brand/brand-mark.svg" alt="">
+        <span>校园搭子</span>
+        <small>演示版</small>
+      </a>
+      <div class="nav-links">
+        <a href="#scenes" data-nav="scenes">校园场景</a>
+        <a href="#flow" data-nav="flow">组队流程</a>
+        <a href="#roles" data-nav="roles">双端同步</a>
+        <a href="#trust" data-nav="trust">组队保障</a>
+      </div>
+      <button class="nav-action js-flow-cta" type="button">体验流程 <span>↗</span></button>
+    </nav>
+    <div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="shell hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">大学生日常活动组队工具</p>
+          <h1>今晚想打球，<br><span>刚好差你一个。</span></h1>
+          <p class="hero-lead">从找到队友到集合见面，报名、群聊、签到都在一个地方。</p>
+          <button class="hero-link js-flow-cta" type="button">体验组队流程 <span>→</span></button>
+          <p class="product-status"><i></i>产品演示项目 · 核心流程已实现 · 无需登录</p>
+        </div>
+
+        <div class="hero-theater reveal" id="heroTheater">
+          <img class="hero-atmosphere" src="assets/campus-dazi-brand/campus-basketball.webp" alt="傍晚在室外篮球场一起打球的学生" fetchpriority="high" decoding="async">
+          <div class="hero-shade" aria-hidden="true"></div>
+          <div class="hero-number" aria-hidden="true"><span id="heroGhostCount">3</span><small>/4</small></div>
+          <div class="hero-device" aria-label="今晚篮球三缺一交互演示">
+            <div class="device-bar"><span>19:00</span><i></i><span>交互演示</span></div>
+            <div class="device-content">
+              <div class="device-title"><div><small>今晚，去动一动</small><strong>今晚篮球三缺一</strong></div><span id="heroStatus">快开始</span></div>
+              <p class="device-meta">东区篮球场 · 今晚 19:00—20:30</p>
+              <div class="device-tags"><span>新手友好</span><span>示例活动</span></div>
+              <div class="device-members">
+                <div class="members-copy"><span>已报名成员</span><strong id="heroCount">3/4 人</strong></div>
+                <div class="member-row" aria-hidden="true"><i>林</i><i>周</i><i>许</i><i class="open" id="heroSeat">＋</i></div>
+              </div>
+              <button class="device-action" id="heroJoin" type="button">立即报名</button>
+              <p class="device-result" id="heroResult" aria-live="polite"></p>
+            </div>
+          </div>
+          <p class="theater-caption"><span>3/4 → 4/4</span> 状态交互演示，不代表最终产品界面。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="context-section" id="scenes">
+      <div class="shell reveal">
+        <div class="section-intro">
+          <p class="eyebrow">校园场景</p>
+          <h2>临时起意，<br>不该止步于 <span class="no-break">“有人吗？”</span></h2>
+          <p>目标明确、时间窗口短、关系负担轻。大学生需要的不是泛社交，而是把一次具体活动顺利完成。</p>
+        </div>
+        <div class="scene-gallery" aria-label="典型校园活动">
+          <figure class="scene-card scene-study">
+            <img src="assets/campus-dazi-brand/campus-library.webp" alt="在大学图书馆学习的学生" loading="lazy" decoding="async">
+            <figcaption><span>01 / 图书馆 · 今晚 19:30</span><strong>自习搭子</strong><small>安静区 · 2/6 人</small></figcaption>
+          </figure>
+          <figure class="scene-card scene-meal">
+            <img src="assets/campus-dazi-brand/scene-meal.webp" alt="朋友们围坐在桌边一起吃饭" loading="lazy" decoding="async">
+            <figcaption><span>02 / 二食堂 · 12:10</span><strong>拼饭搭子</strong><small>差 2 人 · 1/3 人</small></figcaption>
+          </figure>
+          <figure class="scene-card scene-gaming">
+            <img src="assets/campus-dazi-brand/scene-gaming.webp" alt="朋友们一起玩主机游戏" loading="lazy" decoding="async">
+            <figcaption><span>03 / 宿舍 · 21:00</span><strong>游戏搭子</strong><small>线上语音 · 4/5 人</small></figcaption>
+          </figure>
+          <figure class="scene-card scene-outing">
+            <img src="assets/campus-dazi-brand/scene-outing.webp" alt="朋友们结伴走在山间草坡上" loading="lazy" decoding="async">
+            <figcaption><span>04 / 周六上午</span><strong>出游搭子</strong><small>城郊徒步 · 2/4 人</small></figcaption>
+          </figure>
+        </div>
+        <p class="scene-conclusion">让消息不止被看见，也让活动顺利发生。</p>
+      </div>
+    </section>
+
+    <section class="flow-section" id="flow" tabindex="-1">
+      <div class="shell">
+        <header class="flow-heading reveal">
+          <p class="eyebrow">完整组队流程</p>
+          <h2 id="flowTitle" tabindex="-1">从 3/4 到 4/4。<br>然后，准时开场。</h2>
+          <p>不是再发布一条消息，而是把一次活动从发现、报名，连续带到签到和反馈。</p>
+          <p class="flow-entry" id="flowEntry" aria-live="polite" hidden>接下来，从找到活动开始体验完整流程。</p>
+        </header>
+
+        <div class="flow-experience reveal">
+          <div class="flow-tabs" role="tablist" aria-label="组队流程步骤">
+            <button class="active" type="button" role="tab" aria-selected="true" data-step="0"><span>01</span>发现</button>
+            <button type="button" role="tab" aria-selected="false" data-step="1"><span>02</span>报名</button>
+            <button type="button" role="tab" aria-selected="false" data-step="2"><span>03</span>群聊</button>
+            <button type="button" role="tab" aria-selected="false" data-step="3"><span>04</span>签到</button>
+            <button type="button" role="tab" aria-selected="false" data-step="4"><span>05</span>反馈</button>
+          </div>
+
+          <div class="flow-body">
+            <div class="flow-story">
+              <p class="flow-index" id="flowIndex">01 / 05</p>
+              <h3 id="flowStoryTitle">一句话，找到合适活动。</h3>
+              <p id="flowStoryText">像说话一样表达时间、类型和偏好，系统直接返回可参与的活动。</p>
+              <div class="flow-state-line" id="flowStateLine" aria-live="polite"><i></i><span>当前：正在寻找活动</span></div>
+            </div>
+
+            <div class="flow-device">
+              <div class="device-bar"><span>19:00</span><i></i><span>交互演示</span></div>
+              <div class="flow-progress"><i id="flowProgress"></i><span id="flowProgressText">1/5</span></div>
+              <article class="flow-card" id="flowCard" aria-live="polite"></article>
+              <div class="flow-controls">
+                <button id="flowPrev" type="button" disabled>上一步</button>
+                <button class="primary" id="flowNext" type="button">查看活动</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flow-result" aria-label="流程结果">
+            <span data-result="registered">4/4 人已报名</span>
+            <span data-result="chat">群聊已开启</span>
+            <span data-result="checked">4 人已签到</span>
+            <span data-result="reviewed">活动已完成</span>
+          </div>
+          <div class="implementation-proof">
+            <span>演示范围</span>
+            <strong>活动发现 · 报名入群 · 活动签到 · 评价反馈</strong>
+            <small>以上核心链路已实现；页面中的手机界面为状态交互演示。</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="roles-section" id="roles">
+      <div class="shell reveal">
+        <div class="section-intro centered">
+          <p class="eyebrow">双端同步</p>
+          <h2>你报名的同时，<br>组织者也看到了更新。</h2>
+          <p>同一场活动，同一份状态。一次报名，两端同步更新。</p>
+        </div>
+        <div class="sync-stage" id="syncStage">
+          <div class="sync-side">
+            <small>参与者端</small><strong id="participantCount">3/4</strong><span id="participantLabel">等待报名</span>
+          </div>
+          <button class="sync-action" id="syncAction" type="button"><span>模拟报名</span><small>同步状态</small></button>
+          <div class="sync-side right">
+            <small>组织者端</small><strong id="organizerCount">3/4</strong><span id="organizerLabel">成员 3 人</span>
+          </div>
+        </div>
+        <p class="sync-announcement" id="syncAnnouncement" aria-live="polite">点击中间节点，查看一次报名如何同步到组织者端。</p>
+      </div>
+    </section>
+
+    <section class="trust-section" id="trust">
+      <div class="shell">
+        <div class="section-intro reveal">
+          <p class="eyebrow">组队保障</p>
+          <h2 id="trustTitle" tabindex="-1">轻松组队，<br>也把安心放在前面。</h2>
+          <p>身份验证、活动复核和反馈进度，为陌生人线下组队增加一层可解释的保障。</p>
+        </div>
+        <div class="trust-line reveal">
+          <div><span>01</span><strong>学校邮箱辅助验证</strong><p>通过学校邮箱辅助确认校园身份。</p><small>林同学 · 邮箱已验证</small></div>
+          <div><span>02</span><strong>异常活动先复核</strong><p>需要进一步核实的活动暂不公开。</p><small>审核中 · 暂未公开</small></div>
+          <div><span>03</span><strong>反馈进度可查看</strong><p>活动结束后提交反馈并查看处理状态。</p><small>已提交 → 处理中</small></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="closing" id="closing">
+      <div class="shell reveal">
+        <img src="assets/campus-dazi-brand/brand-mark.svg" alt="校园搭子品牌标识">
+        <h2>下一场活动，<br>别只停在群里一句<br>“有人吗？”</h2>
+        <p>从差一个人，到活动完成，让每一步都有清楚状态。</p>
+        <button class="closing-action js-flow-cta" id="closingAction" type="button">体验完整组队流程 <span>→</span></button>
+        <small id="closingHelper">5 步体验 · 无需登录</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div><a class="footer-brand" href="#top"><img src="assets/campus-dazi-brand/brand-mark.svg" alt=""><strong>校园搭子</strong></a><p>大学生日常活动组队工具。</p></div>
+      <div><strong>产品状态</strong><span>产品演示项目</span><span>核心流程已实现</span></div>
+      <div><strong>说明</strong><span>示例活动不代表真实运营</span><span>不代表学校官方背书</span><span>场景图片来源记录见品牌说明</span></div>
+    </div>
+  </footer>
+
+  <button class="mobile-cta js-flow-cta" id="mobileCta" type="button">体验流程</button>
+
+  <aside class="tweaks-panel" id="tweaksPanel" aria-label="Tweaks">
+    <h2>Tweaks</h2>
+    <label><span>减少动态效果</span><input id="motionToggle" type="checkbox"></label>
+    <label><span>显示布局网格</span><input id="gridToggle" type="checkbox"></label>
+  </aside>
+
+  <script src="assets/campus-dazi-brand/campus-dazi-v4.js"></script>
+</body>
+</html>
